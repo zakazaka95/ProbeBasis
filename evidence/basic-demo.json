@@ -1,0 +1,307 @@
+{
+  "chainId": 61997,
+  "testnetOnly": true,
+  "transactionValue": "0",
+  "scope": "One synthetic open, assess and select example per contract.",
+  "name": "ProbeBasis",
+  "sourceFile": "probebasis/ProbeBasis.py",
+  "state": "COMPLETE",
+  "transactions": {
+    "deployment": {
+      "hash": "0xd7e27db71ab2f9305ad16b6112f41cd0f48a928f7f74b2b64f12fcdf79fd5df6",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xd7e27db71ab2f9305ad16b6112f41cd0f48a928f7f74b2b64f12fcdf79fd5df6",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "open": {
+      "hash": "0x11149fe8ebd4cdcaf81fdbda0d6a62db915128499fb5a5a5c93751a92fcf54f0",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x11149fe8ebd4cdcaf81fdbda0d6a62db915128499fb5a5a5c93751a92fcf54f0",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "assess": {
+      "hash": "0x191a5f6d29700aa4299e16596a6d4d273979026e0f393c92dfedaa4e83558d04",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x191a5f6d29700aa4299e16596a6d4d273979026e0f393c92dfedaa4e83558d04",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "select_basis": {
+      "hash": "0x7bf204a856134172ae6725cd24843948cdd4e77fc7f52850dac028398bafb771",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x7bf204a856134172ae6725cd24843948cdd4e77fc7f52850dac028398bafb771",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    }
+  },
+  "basicPathSuccessful": true,
+  "address": "0xa91E9E76a7527ce9ceA069f28cbDa400765b10f3",
+  "contractAddress": "0xa91E9E76a7527ce9ceA069f28cbDa400765b10f3",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0xa91E9E76a7527ce9ceA069f28cbDa400765b10f3",
+  "sourceSha256": "8bd90885b186f3b9c5692ca22b4a6ee957d394cd153f59b086f0558f99b744ec",
+  "deploymentTxHash": "0xd7e27db71ab2f9305ad16b6112f41cd0f48a928f7f74b2b64f12fcdf79fd5df6",
+  "isolatedTestOwner": "0x90770855D168E0DC8Bbe7D622f8e524eb020aBd2",
+  "deployedSourceVerified": true,
+  "matchingDeployedSource": true,
+  "proofRelativeDirectory": "probebasis",
+  "assessment": {
+    "attempts": 1,
+    "basis": null,
+    "basis_hash": null,
+    "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+    "locked": {
+      "candidates": [
+        {
+          "name": "Zero",
+          "spec": "Accept exactly integer 0; reject every other input."
+        },
+        {
+          "name": "One",
+          "spec": "Accept exactly integer 1; reject every other input."
+        },
+        {
+          "name": "Either",
+          "spec": "Accept exactly integers 0 and 1; reject every other input."
+        }
+      ],
+      "context": "Each candidate is a deterministic integer-input adapter. Accept/reject behavior is exactly the complete specification given for that candidate.",
+      "id": 0,
+      "owner": "0x90770855d168e0dc8bbe7d622f8e524eb020abd2",
+      "probes": [
+        {
+          "cost": 1,
+          "name": "zero",
+          "question": "Does it accept integer 0?"
+        },
+        {
+          "cost": 1,
+          "name": "one",
+          "question": "Does it accept integer 1?"
+        },
+        {
+          "cost": 3,
+          "name": "zero-expensive",
+          "question": "Does it accept integer 0?"
+        }
+      ],
+      "purpose": "Synthetic adapter diagnosis"
+    },
+    "receipt": {
+      "analysis": {
+        "indistinguishable_pairs": [],
+        "minimum_cost": 2,
+        "optimal_masks": [
+          3
+        ],
+        "separable": true
+      },
+      "attempt": 1,
+      "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1856,
+      "matrix": [
+        [
+          "YES",
+          "NO",
+          "YES"
+        ],
+        [
+          "NO",
+          "YES",
+          "NO"
+        ],
+        [
+          "YES",
+          "YES",
+          "YES"
+        ]
+      ],
+      "prompt_hash": "0fa90e12f82212fb7ae74821beb21ec5aaf78e1e4f87022c23ed53d270435005",
+      "schema": "probebasis-v1",
+      "truncated": false
+    },
+    "receipt_hash": "0af6525cd27094e7d63fd7891de69928c0563b2e36edaa56c6e63cff742128f3",
+    "status": "CERTIFIED"
+  },
+  "finalState": {
+    "attempts": 1,
+    "basis": {
+      "candidates": [
+        "Zero",
+        "One",
+        "Either"
+      ],
+      "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+      "cost": 2,
+      "probe_mask": 3,
+      "probes": [
+        {
+          "cost": 1,
+          "name": "zero",
+          "question": "Does it accept integer 0?"
+        },
+        {
+          "cost": 1,
+          "name": "one",
+          "question": "Does it accept integer 1?"
+        }
+      ],
+      "receipt_hash": "0af6525cd27094e7d63fd7891de69928c0563b2e36edaa56c6e63cff742128f3",
+      "schema": "probebasis-v1",
+      "signatures": [
+        [
+          "YES",
+          "NO"
+        ],
+        [
+          "NO",
+          "YES"
+        ],
+        [
+          "YES",
+          "YES"
+        ]
+      ]
+    },
+    "basis_hash": "96ee35915b1408433f59d2a7269ab66a9adf0d53afdc8e155112cc925a83f6bd",
+    "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+    "locked": {
+      "candidates": [
+        {
+          "name": "Zero",
+          "spec": "Accept exactly integer 0; reject every other input."
+        },
+        {
+          "name": "One",
+          "spec": "Accept exactly integer 1; reject every other input."
+        },
+        {
+          "name": "Either",
+          "spec": "Accept exactly integers 0 and 1; reject every other input."
+        }
+      ],
+      "context": "Each candidate is a deterministic integer-input adapter. Accept/reject behavior is exactly the complete specification given for that candidate.",
+      "id": 0,
+      "owner": "0x90770855d168e0dc8bbe7d622f8e524eb020abd2",
+      "probes": [
+        {
+          "cost": 1,
+          "name": "zero",
+          "question": "Does it accept integer 0?"
+        },
+        {
+          "cost": 1,
+          "name": "one",
+          "question": "Does it accept integer 1?"
+        },
+        {
+          "cost": 3,
+          "name": "zero-expensive",
+          "question": "Does it accept integer 0?"
+        }
+      ],
+      "purpose": "Synthetic adapter diagnosis"
+    },
+    "receipt": {
+      "analysis": {
+        "indistinguishable_pairs": [],
+        "minimum_cost": 2,
+        "optimal_masks": [
+          3
+        ],
+        "separable": true
+      },
+      "attempt": 1,
+      "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1856,
+      "matrix": [
+        [
+          "YES",
+          "NO",
+          "YES"
+        ],
+        [
+          "NO",
+          "YES",
+          "NO"
+        ],
+        [
+          "YES",
+          "YES",
+          "YES"
+        ]
+      ],
+      "prompt_hash": "0fa90e12f82212fb7ae74821beb21ec5aaf78e1e4f87022c23ed53d270435005",
+      "schema": "probebasis-v1",
+      "truncated": false
+    },
+    "receipt_hash": "0af6525cd27094e7d63fd7891de69928c0563b2e36edaa56c6e63cff742128f3",
+    "status": "SELECTED"
+  },
+  "selected": {
+    "basis": {
+      "candidates": [
+        "Zero",
+        "One",
+        "Either"
+      ],
+      "case_hash": "81e513088742429ed7249af8b1d00c2858370dbf1ab987ce180c00e9c4d5f420",
+      "cost": 2,
+      "probe_mask": 3,
+      "probes": [
+        {
+          "cost": 1,
+          "name": "zero",
+          "question": "Does it accept integer 0?"
+        },
+        {
+          "cost": 1,
+          "name": "one",
+          "question": "Does it accept integer 1?"
+        }
+      ],
+      "receipt_hash": "0af6525cd27094e7d63fd7891de69928c0563b2e36edaa56c6e63cff742128f3",
+      "schema": "probebasis-v1",
+      "signatures": [
+        [
+          "YES",
+          "NO"
+        ],
+        [
+          "NO",
+          "YES"
+        ],
+        [
+          "YES",
+          "YES"
+        ]
+      ]
+    },
+    "basis_hash": "96ee35915b1408433f59d2a7269ab66a9adf0d53afdc8e155112cc925a83f6bd"
+  },
+  "observations": {
+    "[\"NO\",\"YES\"]": {
+      "basis_hash": "96ee35915b1408433f59d2a7269ab66a9adf0d53afdc8e155112cc925a83f6bd",
+      "candidate": "One",
+      "candidate_index": 1,
+      "status": "MATCHED"
+    },
+    "[\"NO\",\"NO\"]": {
+      "basis_hash": "96ee35915b1408433f59d2a7269ab66a9adf0d53afdc8e155112cc925a83f6bd",
+      "candidate": null,
+      "candidate_index": null,
+      "status": "UNMATCHED"
+    }
+  }
+}
